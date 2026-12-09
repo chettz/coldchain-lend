@@ -1,0 +1,31 @@
+[package]
+name = "coldchain_lend"
+version = "0.1.0"
+description = "Created with Anchor"
+edition.workspace = true
+rust-version.workspace = true
+
+[lib]
+crate-type = ["cdylib", "lib"]
+name = "coldchain_lend"
+
+[features]
+default = []
+cpi = ["no-entrypoint"]
+no-entrypoint = []
+no-log-ix-name = []
+idl-build = ["anchor-lang/idl-build", "anchor-spl/idl-build"]
+anchor-debug = []
+custom-heap = []
+custom-panic = []
+
+
+[dependencies]
+anchor-lang = "=1.1.2"
+anchor-spl = "=1.1.2"
+# Host builds (IDL) need the sha2 feature; on-chain uses the SHA-256 syscall.
+solana-sha256-hasher = { version = "3", features = ["sha2"] }
+
+
+[lints.rust]
+unexpected_cfgs = { level = "warn", check-cfg = ['cfg(target_os, values("solana"))'] }

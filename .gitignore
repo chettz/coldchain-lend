@@ -1,0 +1,17 @@
+node_modules
+.pnpm-store
+.next
+.env*
+!.env.example
+keys/
+target/
+.anchor
+test-ledger
+*.log
+**/*.rs.bk
+.yarn
+.surfpool
+PLAN.md
+seed.md
+PROMPT.md
+.cursor/
