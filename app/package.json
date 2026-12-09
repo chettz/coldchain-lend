@@ -6,7 +6,8 @@
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
-    "lint": "eslint"
+    "lint": "eslint",
+    "sync-idl": "cp ../target/idl/coldchain_lend.json lib/idl.json"
   },
   "dependencies": {
     "@anchor-lang/core": "1.1.2",
