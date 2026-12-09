@@ -8,8 +8,11 @@ skip-lint = false
 [programs.localnet]
 coldchain_lend = "eYmmZ9ERxKKKjtEFXXMa7NcUJVLQCvDPWPMJ1568JaV"
 
+[programs.devnet]
+coldchain_lend = "eYmmZ9ERxKKKjtEFXXMa7NcUJVLQCvDPWPMJ1568JaV"
+
 [provider]
-cluster = "localnet"
+cluster = "devnet"
 wallet = "~/.config/solana/id.json"
 
 [scripts]
